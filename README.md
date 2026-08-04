@@ -15,3 +15,12 @@ npm run build
 
 The homepage content lives in `app/page.tsx`, with presentation styles in
 `app/globals.css` and page metadata in `app/layout.tsx`.
+
+## GitHub Pages
+
+The repository root also contains a framework-free `index.html` entry point
+for GitHub Pages. It reuses `app/globals.css`, requires no JavaScript runtime,
+and is intended for the user-site repository `LeiLi91/LeiLi91.github.io`.
+
+To publish it, open the repository's **Settings → Pages**, choose **Deploy from
+a branch**, then select the `main` branch and `/(root)` folder.

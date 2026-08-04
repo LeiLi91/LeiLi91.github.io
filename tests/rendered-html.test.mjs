@@ -55,3 +55,23 @@ test("removes starter-only code and keeps accessible motion preferences", async 
   assert.doesNotMatch(layout, /Starter Project|codex-preview|_sites-preview/);
   assert.doesNotMatch(packageJson, /react-loading-skeleton/);
 });
+
+test("ships a framework-free GitHub Pages entry point", async () => {
+  const [index, noJekyll] = await Promise.all([
+    readFile(new URL("../index.html", import.meta.url), "utf8"),
+    readFile(new URL("../.nojekyll", import.meta.url), "utf8"),
+  ]);
+
+  assert.match(index, /<!doctype html>/i);
+  assert.match(index, /<html lang="en">/i);
+  assert.match(index, /<link rel="stylesheet" href="\.\/app\/globals\.css"/i);
+  assert.match(index, /<link rel="canonical" href="https:\/\/leili91\.github\.io\/"/i);
+  assert.match(index, /id="research"/);
+  assert.match(index, /id="publications"/);
+  assert.match(index, /id="background"/);
+  assert.match(index, /NOVA: A Tensor-Native GPU Codec/);
+  assert.equal((index.match(/class="publication-item"/g) ?? []).length, 10);
+  assert.doesNotMatch(index, /<script|_next|vinext|react|codex-preview/i);
+  assert.doesNotMatch(index, /11\/23\/1998|Female|\+1-234-275-4656/);
+  assert.match(noJekyll, /GitHub Pages/);
+});
