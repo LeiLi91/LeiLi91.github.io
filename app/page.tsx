@@ -154,12 +154,7 @@ export default function Home() {
       <main id="main">
         <section className="hero" aria-labelledby="hero-title">
           <div className="hero-copy">
-            <p className="eyebrow">PhD Candidate · Computer Science</p>
             <h1 id="hero-title">Lei Li<span aria-hidden="true">.</span></h1>
-            <p className="hero-lead">
-              I study efficient and adaptive machine learning, from federated
-              sparse training to accuracy-aware LLM compression.
-            </p>
             <div className="hero-actions">
               <a className="button button-primary" href="mailto:l.li15@vikes.csuohio.edu">
                 Get in touch <span aria-hidden="true">↗</span>

@@ -135,7 +135,6 @@ a {
   padding-block: clamp(5rem, 10vw, 9rem);
 }
 
-.eyebrow,
 .section-kicker,
 .column-label,
 .fact-label {
@@ -144,20 +143,6 @@ a {
   font-weight: 700;
   letter-spacing: 0.16em;
   text-transform: uppercase;
-}
-
-.eyebrow {
-  display: flex;
-  align-items: center;
-  gap: 0.8rem;
-  color: var(--accent);
-}
-
-.eyebrow::before {
-  width: 2.5rem;
-  height: 2px;
-  background: currentColor;
-  content: "";
 }
 
 .hero h1,
@@ -169,17 +154,9 @@ a {
 }
 
 .hero h1 {
-  margin: 1.3rem 0 1.8rem;
+  margin: 0;
   font-size: clamp(5rem, 12vw, 10.5rem);
   line-height: 0.82;
-}
-
-.hero-lead {
-  max-width: 700px;
-  margin: 0;
-  font-size: clamp(1.2rem, 2.1vw, 1.75rem);
-  line-height: 1.42;
-  letter-spacing: -0.025em;
 }
 
 .hero-actions {
@@ -656,10 +633,6 @@ a:focus-visible {
 
   .hero h1 {
     font-size: clamp(4.7rem, 28vw, 7rem);
-  }
-
-  .hero-lead {
-    font-size: 1.15rem;
   }
 
   .button {

@@ -75,6 +75,7 @@ test("ships a framework-free GitHub Pages entry point", async () => {
   assert.match(index, /href="https:\/\/ojs\.aaai\.org\/index\.php\/AAAI\/article\/view\/34019"/);
   assert.match(index, /href="https:\/\/openaccess\.thecvf\.com\/content\/CVPR2026\/html\//);
   assert.doesNotMatch(index, /Selected awards|Tools &amp; interests|Mount Tai/);
+  assert.doesNotMatch(index, /PhD Candidate · Computer Science|I study efficient and adaptive machine learning/);
   assert.doesNotMatch(index, /<script|_next|vinext|react|codex-preview/i);
   assert.doesNotMatch(index, /11\/23\/1998|Female|\+1-234-275-4656/);
   assert.match(noJekyll, /GitHub Pages/);
