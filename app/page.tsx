@@ -154,7 +154,12 @@ export default function Home() {
       <main id="main">
         <section className="hero" aria-labelledby="hero-title">
           <div className="hero-copy">
-            <h1 id="hero-title">Lei Li<span aria-hidden="true">.</span></h1>
+            <h1 id="hero-title" aria-label="Lei Li">
+              <span className="name-line">Lei</span>
+              <span className="name-line name-line-offset">
+                Li<span className="name-dot" aria-hidden="true">.</span>
+              </span>
+            </h1>
             <div className="hero-actions">
               <a className="button button-primary" href="mailto:l.li15@vikes.csuohio.edu">
                 Get in touch <span aria-hidden="true">↗</span>
