@@ -40,6 +40,7 @@ const publications = [
   {
     title:
       "FedSTA: Spatio-Temporal Alternation for Efficient Federated Multi-Task Learning",
+    url: "https://doi.org/10.1109/TCSVT.2026.3681239",
     authors: "Lei Li, Haochen Yang, Jiacheng Guo, Hongkai Yu, Minghai Qin, Tianyun Zhang",
     venue: "IEEE Transactions on Circuits and Systems for Video Technology",
     year: "2026",
@@ -48,6 +49,7 @@ const publications = [
   {
     title:
       "An Efficient and Accurate Dynamic Sparse Training Framework Based on Parameter Freezing",
+    url: "https://ojs.aaai.org/index.php/AAAI/article/view/34019",
     authors: "Lei Li, Haochen Yang, Jiacheng Guo, Hongkai Yu, Minghai Qin, Tianyun Zhang",
     venue: "AAAI Conference on Artificial Intelligence",
     year: "2025",
@@ -55,6 +57,7 @@ const publications = [
   },
   {
     title: "Task-Aware Federated Multi-Task Learning",
+    url: "https://doi.org/10.1145/3743093.3771067",
     authors: "Lei Li, Haochen Yang, Jiacheng Guo, Hongkai Yu, Minghai Qin, Tianyun Zhang",
     venue: "ACM Multimedia Asia",
     year: "2025",
@@ -63,6 +66,7 @@ const publications = [
   {
     title:
       "Unsupervised Multi-Agent and Single-Agent Perception from Cooperative Views",
+    url: "https://openaccess.thecvf.com/content/CVPR2026/html/Yang_Unsupervised_Multi-agent_and_Single-agent_Perception_from_Cooperative_Views_CVPR_2026_paper.html",
     authors:
       "Haochen Yang, Baolu Li, Lei Li, Delin Ren, Jiacheng Guo, Minghai Qin, Tianyun Zhang, Hongkai Yu",
     venue: "IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)",
@@ -72,6 +76,7 @@ const publications = [
   {
     title:
       "DA3D: Domain-Aware Dynamic Adaptation for All-Weather Multimodal 3D Detection",
+    url: "https://doi.org/10.1145/3746027.3755708",
     authors: "Haochen Yang, Lei Li, Jiacheng Guo, Baolu Li, Minghai Qin, Hongkai Yu, Tianyun Zhang",
     venue: "ACM International Conference on Multimedia",
     year: "2025",
@@ -79,6 +84,7 @@ const publications = [
   },
   {
     title: "Robust Multi-Task Adversarial Attacks Using Min-Max Optimization",
+    url: "https://doi.org/10.1109/ICASSP49660.2025.10888541",
     authors: "Jiacheng Guo, Lei Li, Haochen Yang, Baocheng Geng, Hongkai Yu, Minghai Qin, Tianyun Zhang",
     venue: "IEEE International Conference on Acoustics, Speech, and Signal Processing (ICASSP)",
     year: "2025",
@@ -87,6 +93,7 @@ const publications = [
   {
     title:
       "A Min-Max Optimization Framework for Sparse Multi-Task Deep Neural Network",
+    url: "https://doi.org/10.1016/j.neucom.2025.130865",
     authors: "Jiacheng Guo, Lei Li, Huiming Sun, Minghai Qin, Hongkai Yu, Tianyun Zhang",
     venue: "Neurocomputing",
     year: "2025",
@@ -94,6 +101,7 @@ const publications = [
   },
   {
     title: "Stealthy Multi-Task Adversarial Attacks",
+    url: "https://arxiv.org/abs/2411.17936",
     authors: "Jiacheng Guo, Tianyun Zhang, Lei Li, Haochen Yang, Hongkai Yu, Minghai Qin",
     venue: "European Conference on Computer Vision (ECCV)",
     year: "2026",
@@ -119,21 +127,6 @@ const education = [
     degree: "BS in Information and Computing Sciences",
     period: "2016 - 2020",
     detail: "Advanced algebra, mathematical analysis, and discrete mathematics",
-  },
-];
-
-const awards = [
-  {
-    name: "Second-Class Scholarship for Outstanding Academic Achievement",
-    year: "2022",
-  },
-  {
-    name: "Third Prize, Blue Bridge Cup C/C++ B Group",
-    year: "2019",
-  },
-  {
-    name: "Second Provincial Prize, National Mathematical Contest in Modeling",
-    year: "2018",
   },
 ];
 
@@ -239,7 +232,20 @@ export default function Home() {
                   {String(index + 1).padStart(2, "0")}
                 </p>
                 <div className="publication-copy">
-                  <h3>{publication.title}</h3>
+                  <h3>
+                    {publication.url ? (
+                      <a
+                        className="publication-title-link"
+                        href={publication.url}
+                        target="_blank"
+                        rel="noreferrer"
+                      >
+                        {publication.title}
+                      </a>
+                    ) : (
+                      publication.title
+                    )}
+                  </h3>
                   <p className="publication-authors">{publication.authors}</p>
                   <p className="publication-venue">
                     {publication.venue}, {publication.year}
@@ -278,15 +284,6 @@ export default function Home() {
                 </p>
               </article>
 
-              <p className="column-label secondary-label">Selected awards</p>
-              <div className="award-list">
-                {awards.map((award) => (
-                  <div className="award-item" key={award.name}>
-                    <p>{award.name}</p>
-                    <time>{award.year}</time>
-                  </div>
-                ))}
-              </div>
             </div>
 
             <div className="background-column">
@@ -304,14 +301,6 @@ export default function Home() {
                 ))}
               </div>
 
-              <div className="skills-block">
-                <p className="column-label">Tools &amp; interests</p>
-                <p className="skill-line">Python · PyTorch · C++ · MATLAB</p>
-                <p>
-                  Outside research, I enjoy running, fitness, and long-distance
-                  hiking, including multiple 60 km hikes around Mount Tai.
-                </p>
-              </div>
             </div>
           </div>
         </section>
