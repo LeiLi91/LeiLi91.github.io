@@ -169,7 +169,9 @@ export default function Home() {
 
       <main className="page-layout" id="main">
         <aside className="profile-sidebar" aria-label="Profile">
-          <div className="profile-avatar" aria-hidden="true">LL</div>
+          <div className="profile-avatar">
+            <img src="/lei-li-profile.jpg" alt="Lei Li" />
+          </div>
           <div className="profile-summary">
             <p className="profile-name">Lei Li</p>
             <p>PhD Candidate at Cleveland State University</p>
@@ -225,10 +227,6 @@ export default function Home() {
 
           <section className="content-section" id="publications" aria-labelledby="publications-title">
             <h2 id="publications-title">Publications</h2>
-            <p>
-              Selected journal and conference work spanning federated learning, sparse training,
-              model compression, optimization, and multimodal perception.
-            </p>
             <ol className="publication-list">
             {publications.map((publication, index) => (
               <li className="publication-item" key={publication.title}>

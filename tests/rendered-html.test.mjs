@@ -70,6 +70,7 @@ test("ships a framework-free GitHub Pages entry point", async () => {
   assert.match(index, /id="research"/);
   assert.match(index, /id="publications"/);
   assert.match(index, /id="background"/);
+  assert.match(index, /<img src="\/lei-li-profile\.jpg" alt="Lei Li">/);
   assert.match(index, /NOVA: A Tensor-Native GPU Codec/);
   assert.equal((index.match(/<h1\b/g) ?? []).length, 1);
   assert.equal((index.match(/class="publication-item"/g) ?? []).length, 11);
@@ -87,6 +88,7 @@ test("ships a framework-free GitHub Pages entry point", async () => {
   assert.doesNotMatch(index, /IEEE International Symposium on High-Performance Computer Architecture/);
   assert.doesNotMatch(index, /AAAI Conference on Artificial Intelligence/);
   assert.doesNotMatch(index, /Selected awards|Tools &amp; interests|Mount Tai/);
+  assert.doesNotMatch(index, /Selected journal and conference work spanning/);
   assert.doesNotMatch(index, /PhD Candidate · Computer Science|I study efficient and adaptive machine learning/);
   assert.doesNotMatch(index, /<script|_next|vinext|react|codex-preview/i);
   assert.doesNotMatch(index, /11\/23\/1998|Female|\+1-234-275-4656/);
