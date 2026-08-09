@@ -38,6 +38,14 @@ const publications = [
   },
   {
     title:
+      "Adaptive Parameter Freezing and Sparse Upload for Efficient Federated Dynamic Sparse Training",
+    authors: "Lei Li, Haochen Yang, Jiacheng Guo, Hongkai Yu, Minghai Qin, Tianyun Zhang",
+    venue: "Pattern Recognition",
+    year: "2027",
+    tags: ["Under review"],
+  },
+  {
+    title:
       "FedSTA: Spatio-Temporal Alternation for Efficient Federated Multi-Task Learning",
     url: "https://doi.org/10.1109/TCSVT.2026.3681239",
     authors: "Lei Li, Haochen Yang, Jiacheng Guo, Hongkai Yu, Minghai Qin, Tianyun Zhang",

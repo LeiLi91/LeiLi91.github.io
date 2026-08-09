@@ -72,7 +72,7 @@ test("ships a framework-free GitHub Pages entry point", async () => {
   assert.match(index, /id="background"/);
   assert.match(index, /NOVA: A Tensor-Native GPU Codec/);
   assert.equal((index.match(/<h1\b/g) ?? []).length, 1);
-  assert.equal((index.match(/class="publication-item"/g) ?? []).length, 10);
+  assert.equal((index.match(/class="publication-item"/g) ?? []).length, 11);
   assert.equal((index.match(/class="publication-title-link"/g) ?? []).length, 8);
   assert.equal((index.match(/target="_blank" rel="noreferrer"/g) ?? []).length, 8);
   assert.match(index, /href="https:\/\/ojs\.aaai\.org\/index\.php\/AAAI\/article\/view\/34019"/);
@@ -82,6 +82,8 @@ test("ships a framework-free GitHub Pages entry point", async () => {
   assert.match(index, /<p class="publication-venue">TCSVT2026<\/p>/);
   assert.match(index, /<p class="publication-venue">CVPR2026<\/p>/);
   assert.match(index, /<p class="publication-venue">ACM MM2025<\/p>/);
+  assert.match(index, /Adaptive Parameter Freezing and Sparse Upload for Efficient Federated Dynamic Sparse Training/);
+  assert.match(index, /<p class="publication-venue">Pattern Recognition2027<\/p>/);
   assert.doesNotMatch(index, /IEEE International Symposium on High-Performance Computer Architecture/);
   assert.doesNotMatch(index, /AAAI Conference on Artificial Intelligence/);
   assert.doesNotMatch(index, /Selected awards|Tools &amp; interests|Mount Tai/);
