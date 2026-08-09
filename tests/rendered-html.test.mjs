@@ -81,6 +81,7 @@ test("ships a framework-free GitHub Pages entry point", async () => {
   assert.match(index, /<p class="publication-venue">AAAI2027<\/p>/);
   assert.match(index, /<p class="publication-venue">TCSVT2026<\/p>/);
   assert.match(index, /<p class="publication-venue">CVPR2026<\/p>/);
+  assert.match(index, /<p class="publication-venue">ACM MM2025<\/p>/);
   assert.doesNotMatch(index, /IEEE International Symposium on High-Performance Computer Architecture/);
   assert.doesNotMatch(index, /AAAI Conference on Artificial Intelligence/);
   assert.doesNotMatch(index, /Selected awards|Tools &amp; interests|Mount Tai/);

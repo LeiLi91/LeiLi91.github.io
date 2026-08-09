@@ -77,7 +77,7 @@ const publications = [
       "DA3D: Domain-Aware Dynamic Adaptation for All-Weather Multimodal 3D Detection",
     url: "https://doi.org/10.1145/3746027.3755708",
     authors: "Haochen Yang, Lei Li, Jiacheng Guo, Baolu Li, Minghai Qin, Hongkai Yu, Tianyun Zhang",
-    venue: "MM",
+    venue: "ACM MM",
     year: "2025",
     tags: ["Co-first author"],
   },
