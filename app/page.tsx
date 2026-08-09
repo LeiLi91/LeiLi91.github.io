@@ -42,7 +42,7 @@ const publications = [
     authors: "Lei Li, Haochen Yang, Jiacheng Guo, Hongkai Yu, Minghai Qin, Tianyun Zhang",
     venue: "Pattern Recognition",
     year: "2027",
-    tags: ["Under review"],
+    tags: ["Under review", "First author"],
   },
   {
     title:
