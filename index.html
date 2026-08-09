@@ -4,10 +4,7 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Lei Li | Machine Learning Researcher</title>
-    <meta
-      name="description"
-      content="Lei Li is a PhD candidate in Computer Science researching federated learning, efficient deep learning, and mathematical optimization."
-    >
+    <meta name="description" content="Lei Li is a PhD candidate in Computer Science researching federated learning, efficient deep learning, and mathematical optimization.">
     <meta property="og:type" content="website">
     <meta property="og:title" content="Lei Li | Machine Learning Researcher">
     <meta property="og:description" content="Federated learning, efficient AI, and mathematical optimization.">
@@ -28,304 +25,181 @@
       <a class="skip-link" href="#main">Skip to content</a>
 
       <header class="site-header">
-        <a class="brand" href="#top" aria-label="Lei Li, home">
-          LL<span aria-hidden="true">.</span>
-        </a>
-        <nav class="site-nav" aria-label="Primary navigation">
-          <a href="#research">Research</a>
-          <a href="#publications">Publications</a>
-          <a href="#background">Background</a>
-          <a class="nav-contact" href="mailto:l.li15@vikes.csuohio.edu">
-            Contact <span aria-hidden="true">↗</span>
-          </a>
-        </nav>
+        <div class="header-inner">
+          <a class="brand" href="#top" aria-label="Lei Li, home">Lei Li</a>
+          <nav class="site-nav" aria-label="Primary navigation">
+            <a href="#research">Research</a>
+            <a href="#publications">Publications</a>
+            <a href="#background">Background</a>
+          </nav>
+          <details class="mobile-navigation">
+            <summary aria-label="Open navigation"><span aria-hidden="true">☰</span></summary>
+            <div>
+              <a href="#research">Research</a>
+              <a href="#publications">Publications</a>
+              <a href="#background">Background</a>
+            </div>
+          </details>
+        </div>
       </header>
 
-      <main id="main">
-        <section class="hero" aria-labelledby="hero-title">
-          <div class="hero-copy">
-            <h1 id="hero-title" aria-label="Lei Li">
-              <span class="name-line">Lei</span>
-              <span class="name-line name-line-offset">Li<span class="name-dot" aria-hidden="true">.</span></span>
-            </h1>
-            <div class="hero-actions">
-              <a class="button button-primary" href="mailto:l.li15@vikes.csuohio.edu">
-                Get in touch <span aria-hidden="true">↗</span>
-              </a>
-              <a class="button button-secondary" href="#publications">
-                View publications <span aria-hidden="true">↓</span>
-              </a>
-            </div>
+      <main class="page-layout" id="main">
+        <aside class="profile-sidebar" aria-label="Profile">
+          <div class="profile-avatar" aria-hidden="true">LL</div>
+          <div class="profile-summary">
+            <p class="profile-name">Lei Li</p>
+            <p>PhD Candidate at Cleveland State University</p>
           </div>
+          <a class="profile-email-button" href="mailto:l.li15@vikes.csuohio.edu">Email</a>
+          <ul class="profile-meta">
+            <li><span aria-hidden="true">●</span> Cleveland, Ohio</li>
+            <li><span aria-hidden="true">◆</span> Cleveland State University</li>
+            <li><a href="mailto:l.li15@vikes.csuohio.edu"><span aria-hidden="true">✉</span> Email</a></li>
+            <li><a href="https://github.com/LeiLi91"><span aria-hidden="true">⌘</span> GitHub</a></li>
+          </ul>
+        </aside>
 
-          <aside class="hero-card" aria-label="Current position and research summary">
-            <div class="availability-line">
-              <span class="status-dot" aria-hidden="true"></span>
-              Cleveland, Ohio
-            </div>
-            <div class="fact">
-              <p class="fact-label">Currently</p>
-              <p>PhD Candidate at Cleveland State University</p>
-            </div>
-            <div class="fact">
-              <p class="fact-label">Research</p>
-              <p>Federated learning, deep learning, and mathematical optimization</p>
-            </div>
-            <div class="fact">
-              <p class="fact-label">Recent work</p>
-              <p>Fast, tensor-native compression for large language models</p>
-            </div>
-          </aside>
-        </section>
-
-        <section class="section" id="research" aria-labelledby="research-title">
-          <div class="section-heading">
-            <p class="section-kicker">01 / Research</p>
-            <div>
-              <h2 id="research-title">Building learning systems that do more with less.</h2>
-              <p class="section-intro">
-                My work connects algorithm design with efficient AI systems,
-                focusing on methods that are adaptive, robust, and practical to deploy.
-              </p>
-            </div>
-          </div>
-
-          <div class="research-grid">
-            <article class="research-card">
-              <p class="card-number">01</p>
-              <h3>Federated Learning</h3>
-              <p>
-                Efficient sparse and multi-task learning across distributed clients,
-                with an emphasis on adaptive training and communication efficiency.
-              </p>
-            </article>
-            <article class="research-card">
-              <p class="card-number">02</p>
-              <h3>Efficient AI Systems</h3>
-              <p>
-                Fast, accuracy-aware compression for large language models and
-                tensor-native GPU codecs that reduce latency and energy use.
-              </p>
-            </article>
-            <article class="research-card">
-              <p class="card-number">03</p>
-              <h3>Mathematical Optimization</h3>
-              <p>
-                Optimization methods for dynamic sparsity, min-max learning, and
-                robust multi-task neural networks.
-              </p>
-            </article>
-          </div>
-        </section>
-
-        <section class="section" id="publications" aria-labelledby="publications-title">
-          <div class="section-heading">
-            <p class="section-kicker">02 / Publications</p>
-            <div>
-              <h2 id="publications-title">Research across efficient learning and perception.</h2>
-              <p class="section-intro">
-                Selected journal and conference work spanning federated learning,
-                sparse training, model compression, optimization, and multimodal perception.
-              </p>
-            </div>
-          </div>
-
-          <ol class="publication-list">
-            <li class="publication-item">
-              <p class="publication-index" aria-hidden="true">01</p>
-              <div class="publication-copy">
-                <h3>NOVA: A Tensor-Native GPU Codec for Fast and Accuracy-Aware LLM Weight Compression</h3>
-                <p class="publication-authors">Lei Li, Haochen Yang, Ben Mechels, Tianyun Zhang, Caiwen Ding</p>
-                <p class="publication-venue">IEEE International Symposium on High-Performance Computer Architecture (HPCA), 2027</p>
-              </div>
-              <div class="publication-tags" aria-label="Publication details">
-                <span>Under review</span>
-                <span>First author</span>
-              </div>
-            </li>
-            <li class="publication-item">
-              <p class="publication-index" aria-hidden="true">02</p>
-              <div class="publication-copy">
-                <h3>DyFreeze: A Dynamic Parameter-Freezing Framework for Federated Sparse Training</h3>
-                <p class="publication-authors">Lei Li, Haochen Yang, Jiacheng Guo, Hongkai Yu, Minghai Qin, Tianyun Zhang</p>
-                <p class="publication-venue">AAAI Conference on Artificial Intelligence, 2027</p>
-              </div>
-              <div class="publication-tags" aria-label="Publication details">
-                <span>Under review</span>
-                <span>First author</span>
-              </div>
-            </li>
-            <li class="publication-item">
-              <p class="publication-index" aria-hidden="true">03</p>
-              <div class="publication-copy">
-                <h3><a class="publication-title-link" href="https://doi.org/10.1109/TCSVT.2026.3681239" target="_blank" rel="noreferrer">FedSTA: Spatio-Temporal Alternation for Efficient Federated Multi-Task Learning</a></h3>
-                <p class="publication-authors">Lei Li, Haochen Yang, Jiacheng Guo, Hongkai Yu, Minghai Qin, Tianyun Zhang</p>
-                <p class="publication-venue">IEEE Transactions on Circuits and Systems for Video Technology, 2026</p>
-              </div>
-              <div class="publication-tags" aria-label="Publication details">
-                <span>Journal</span>
-                <span>First author</span>
-              </div>
-            </li>
-            <li class="publication-item">
-              <p class="publication-index" aria-hidden="true">04</p>
-              <div class="publication-copy">
-                <h3><a class="publication-title-link" href="https://ojs.aaai.org/index.php/AAAI/article/view/34019" target="_blank" rel="noreferrer">An Efficient and Accurate Dynamic Sparse Training Framework Based on Parameter Freezing</a></h3>
-                <p class="publication-authors">Lei Li, Haochen Yang, Jiacheng Guo, Hongkai Yu, Minghai Qin, Tianyun Zhang</p>
-                <p class="publication-venue">AAAI Conference on Artificial Intelligence, 2025</p>
-              </div>
-              <div class="publication-tags" aria-label="Publication details">
-                <span>Conference</span>
-                <span>First author</span>
-              </div>
-            </li>
-            <li class="publication-item">
-              <p class="publication-index" aria-hidden="true">05</p>
-              <div class="publication-copy">
-                <h3><a class="publication-title-link" href="https://doi.org/10.1145/3743093.3771067" target="_blank" rel="noreferrer">Task-Aware Federated Multi-Task Learning</a></h3>
-                <p class="publication-authors">Lei Li, Haochen Yang, Jiacheng Guo, Hongkai Yu, Minghai Qin, Tianyun Zhang</p>
-                <p class="publication-venue">ACM Multimedia Asia, 2025</p>
-              </div>
-              <div class="publication-tags" aria-label="Publication details">
-                <span>Conference</span>
-                <span>First author</span>
-              </div>
-            </li>
-            <li class="publication-item">
-              <p class="publication-index" aria-hidden="true">06</p>
-              <div class="publication-copy">
-                <h3><a class="publication-title-link" href="https://openaccess.thecvf.com/content/CVPR2026/html/Yang_Unsupervised_Multi-agent_and_Single-agent_Perception_from_Cooperative_Views_CVPR_2026_paper.html" target="_blank" rel="noreferrer">Unsupervised Multi-Agent and Single-Agent Perception from Cooperative Views</a></h3>
-                <p class="publication-authors">Haochen Yang, Baolu Li, Lei Li, Delin Ren, Jiacheng Guo, Minghai Qin, Tianyun Zhang, Hongkai Yu</p>
-                <p class="publication-venue">IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR), 2026</p>
-              </div>
-              <div class="publication-tags" aria-label="Publication details">
-                <span>Conference</span>
-              </div>
-            </li>
-            <li class="publication-item">
-              <p class="publication-index" aria-hidden="true">07</p>
-              <div class="publication-copy">
-                <h3><a class="publication-title-link" href="https://doi.org/10.1145/3746027.3755708" target="_blank" rel="noreferrer">DA3D: Domain-Aware Dynamic Adaptation for All-Weather Multimodal 3D Detection</a></h3>
-                <p class="publication-authors">Haochen Yang, Lei Li, Jiacheng Guo, Baolu Li, Minghai Qin, Hongkai Yu, Tianyun Zhang</p>
-                <p class="publication-venue">ACM International Conference on Multimedia, 2025</p>
-              </div>
-              <div class="publication-tags" aria-label="Publication details">
-                <span>Co-first author</span>
-              </div>
-            </li>
-            <li class="publication-item">
-              <p class="publication-index" aria-hidden="true">08</p>
-              <div class="publication-copy">
-                <h3><a class="publication-title-link" href="https://doi.org/10.1109/ICASSP49660.2025.10888541" target="_blank" rel="noreferrer">Robust Multi-Task Adversarial Attacks Using Min-Max Optimization</a></h3>
-                <p class="publication-authors">Jiacheng Guo, Lei Li, Haochen Yang, Baocheng Geng, Hongkai Yu, Minghai Qin, Tianyun Zhang</p>
-                <p class="publication-venue">IEEE International Conference on Acoustics, Speech, and Signal Processing (ICASSP), 2025</p>
-              </div>
-              <div class="publication-tags" aria-label="Publication details">
-                <span>Conference</span>
-              </div>
-            </li>
-            <li class="publication-item">
-              <p class="publication-index" aria-hidden="true">09</p>
-              <div class="publication-copy">
-                <h3><a class="publication-title-link" href="https://doi.org/10.1016/j.neucom.2025.130865" target="_blank" rel="noreferrer">A Min-Max Optimization Framework for Sparse Multi-Task Deep Neural Network</a></h3>
-                <p class="publication-authors">Jiacheng Guo, Lei Li, Huiming Sun, Minghai Qin, Hongkai Yu, Tianyun Zhang</p>
-                <p class="publication-venue">Neurocomputing, 2025</p>
-              </div>
-              <div class="publication-tags" aria-label="Publication details">
-                <span>Journal</span>
-              </div>
-            </li>
-            <li class="publication-item">
-              <p class="publication-index" aria-hidden="true">10</p>
-              <div class="publication-copy">
-                <h3><a class="publication-title-link" href="https://arxiv.org/abs/2411.17936" target="_blank" rel="noreferrer">Stealthy Multi-Task Adversarial Attacks</a></h3>
-                <p class="publication-authors">Jiacheng Guo, Tianyun Zhang, Lei Li, Haochen Yang, Hongkai Yu, Minghai Qin</p>
-                <p class="publication-venue">European Conference on Computer Vision (ECCV), 2026</p>
-              </div>
-              <div class="publication-tags" aria-label="Publication details">
-                <span>Conference</span>
-              </div>
-            </li>
-          </ol>
-        </section>
-
-        <section class="section" id="background" aria-labelledby="background-title">
-          <div class="section-heading compact-heading">
-            <p class="section-kicker">03 / Background</p>
-            <h2 id="background-title">Experience shaped by research and mathematics.</h2>
-          </div>
-
-          <div class="background-grid">
-            <div class="background-column">
-              <p class="column-label">Experience</p>
-              <article class="timeline-item featured-item">
-                <div class="timeline-topline">
-                  <h3>University of Minnesota, Twin Cities</h3>
-                  <time>May - Aug 2026</time>
-                </div>
-                <p class="timeline-role">Research Intern · Minneapolis, Minnesota</p>
-                <p>
-                  Developed NOVA, a tensor-native GPU codec for efficient LLM
-                  checkpoint compression, under the supervision of Prof. Caiwen Ding.
-                  The work combines prediction, transform coding, Hessian-guided
-                  optimization, and residual repair to reduce latency and energy use.
-                </p>
-              </article>
-
-            </div>
-
-            <div class="background-column">
-              <p class="column-label">Education</p>
-              <div class="education-list">
-                <article class="timeline-item">
-                  <div class="timeline-topline">
-                    <h3>Cleveland State University</h3>
-                    <time>2023 - Present</time>
-                  </div>
-                  <p class="timeline-role">PhD Candidate in Computer Science</p>
-                  <p>GPA 3.81/4.0 · Advisor: Dr. Tianyun Zhang</p>
-                </article>
-                <article class="timeline-item">
-                  <div class="timeline-topline">
-                    <h3>Qingdao University</h3>
-                    <time>2021 - 2023</time>
-                  </div>
-                  <p class="timeline-role">MS in Software Engineering</p>
-                  <p>GPA 3.81/4.0 · Advisor: Dr. Min Gan</p>
-                </article>
-                <article class="timeline-item">
-                  <div class="timeline-topline">
-                    <h3>University of Jinan</h3>
-                    <time>2016 - 2020</time>
-                  </div>
-                  <p class="timeline-role">BS in Information and Computing Sciences</p>
-                  <p>Advanced algebra, mathematical analysis, and discrete mathematics</p>
-                </article>
-              </div>
-
-            </div>
-          </div>
-        </section>
-
-        <section class="contact-section" id="contact" aria-labelledby="contact-title">
-          <div class="contact-panel">
-            <p class="section-kicker light-kicker">04 / Contact</p>
-            <h2 id="contact-title">Let's talk about efficient and collaborative AI.</h2>
+        <article class="content-column">
+          <section class="intro-section" aria-labelledby="hero-title">
+            <h1 id="hero-title">Lei Li</h1>
+            <h2>About Me</h2>
+            <p>I’m a PhD Candidate in Computer Science at <strong>Cleveland State University</strong>.</p>
             <p>
-              For research conversations and collaborations, the best way to
-              reach me is by email.
+              My work connects algorithm design with efficient AI systems, focusing on methods that
+              are adaptive, robust, and practical to deploy. My recent work explores fast,
+              tensor-native compression for large language models.
             </p>
-            <a class="contact-link" href="mailto:l.li15@vikes.csuohio.edu">
-              l.li15@vikes.csuohio.edu <span aria-hidden="true">↗</span>
-            </a>
-          </div>
-        </section>
+          </section>
+
+          <section class="content-section" id="research" aria-labelledby="research-title">
+            <h2 id="research-title">Research Interests</h2>
+            <p>
+              My research focuses on federated learning, efficient AI systems, and mathematical
+              optimization, with emphasis on:
+            </p>
+            <ul class="research-list">
+              <li><strong>Federated Learning</strong><span>Efficient sparse and multi-task learning across distributed clients, with an emphasis on adaptive training and communication efficiency.</span></li>
+              <li><strong>Efficient AI Systems</strong><span>Fast, accuracy-aware compression for large language models and tensor-native GPU codecs that reduce latency and energy use.</span></li>
+              <li><strong>Mathematical Optimization</strong><span>Optimization methods for dynamic sparsity, min-max learning, and robust multi-task neural networks.</span></li>
+            </ul>
+          </section>
+
+          <section class="content-section" id="publications" aria-labelledby="publications-title">
+            <h2 id="publications-title">Publications</h2>
+            <p>Selected journal and conference work spanning federated learning, sparse training, model compression, optimization, and multimodal perception.</p>
+            <ol class="publication-list">
+              <li class="publication-item">
+                <div class="publication-copy">
+                  <h3>NOVA: A Tensor-Native GPU Codec for Fast and Accuracy-Aware LLM Weight Compression</h3>
+                  <p class="publication-authors">Lei Li, Haochen Yang, Ben Mechels, Tianyun Zhang, Caiwen Ding</p>
+                  <p class="publication-venue">IEEE International Symposium on High-Performance Computer Architecture (HPCA), 2027</p>
+                </div>
+                <div class="publication-tags" aria-label="Publication details"><span class="publication-number" aria-hidden="true">01</span><span>Under review</span><span>First author</span></div>
+              </li>
+              <li class="publication-item">
+                <div class="publication-copy">
+                  <h3>DyFreeze: A Dynamic Parameter-Freezing Framework for Federated Sparse Training</h3>
+                  <p class="publication-authors">Lei Li, Haochen Yang, Jiacheng Guo, Hongkai Yu, Minghai Qin, Tianyun Zhang</p>
+                  <p class="publication-venue">AAAI Conference on Artificial Intelligence, 2027</p>
+                </div>
+                <div class="publication-tags" aria-label="Publication details"><span class="publication-number" aria-hidden="true">02</span><span>Under review</span><span>First author</span></div>
+              </li>
+              <li class="publication-item">
+                <div class="publication-copy">
+                  <h3><a class="publication-title-link" href="https://doi.org/10.1109/TCSVT.2026.3681239" target="_blank" rel="noreferrer">FedSTA: Spatio-Temporal Alternation for Efficient Federated Multi-Task Learning</a></h3>
+                  <p class="publication-authors">Lei Li, Haochen Yang, Jiacheng Guo, Hongkai Yu, Minghai Qin, Tianyun Zhang</p>
+                  <p class="publication-venue">IEEE Transactions on Circuits and Systems for Video Technology, 2026</p>
+                </div>
+                <div class="publication-tags" aria-label="Publication details"><span class="publication-number" aria-hidden="true">03</span><span>Journal</span><span>First author</span></div>
+              </li>
+              <li class="publication-item">
+                <div class="publication-copy">
+                  <h3><a class="publication-title-link" href="https://ojs.aaai.org/index.php/AAAI/article/view/34019" target="_blank" rel="noreferrer">An Efficient and Accurate Dynamic Sparse Training Framework Based on Parameter Freezing</a></h3>
+                  <p class="publication-authors">Lei Li, Haochen Yang, Jiacheng Guo, Hongkai Yu, Minghai Qin, Tianyun Zhang</p>
+                  <p class="publication-venue">AAAI Conference on Artificial Intelligence, 2025</p>
+                </div>
+                <div class="publication-tags" aria-label="Publication details"><span class="publication-number" aria-hidden="true">04</span><span>Conference</span><span>First author</span></div>
+              </li>
+              <li class="publication-item">
+                <div class="publication-copy">
+                  <h3><a class="publication-title-link" href="https://doi.org/10.1145/3743093.3771067" target="_blank" rel="noreferrer">Task-Aware Federated Multi-Task Learning</a></h3>
+                  <p class="publication-authors">Lei Li, Haochen Yang, Jiacheng Guo, Hongkai Yu, Minghai Qin, Tianyun Zhang</p>
+                  <p class="publication-venue">ACM Multimedia Asia, 2025</p>
+                </div>
+                <div class="publication-tags" aria-label="Publication details"><span class="publication-number" aria-hidden="true">05</span><span>Conference</span><span>First author</span></div>
+              </li>
+              <li class="publication-item">
+                <div class="publication-copy">
+                  <h3><a class="publication-title-link" href="https://openaccess.thecvf.com/content/CVPR2026/html/Yang_Unsupervised_Multi-agent_and_Single-agent_Perception_from_Cooperative_Views_CVPR_2026_paper.html" target="_blank" rel="noreferrer">Unsupervised Multi-Agent and Single-Agent Perception from Cooperative Views</a></h3>
+                  <p class="publication-authors">Haochen Yang, Baolu Li, Lei Li, Delin Ren, Jiacheng Guo, Minghai Qin, Tianyun Zhang, Hongkai Yu</p>
+                  <p class="publication-venue">IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR), 2026</p>
+                </div>
+                <div class="publication-tags" aria-label="Publication details"><span class="publication-number" aria-hidden="true">06</span><span>Conference</span></div>
+              </li>
+              <li class="publication-item">
+                <div class="publication-copy">
+                  <h3><a class="publication-title-link" href="https://doi.org/10.1145/3746027.3755708" target="_blank" rel="noreferrer">DA3D: Domain-Aware Dynamic Adaptation for All-Weather Multimodal 3D Detection</a></h3>
+                  <p class="publication-authors">Haochen Yang, Lei Li, Jiacheng Guo, Baolu Li, Minghai Qin, Hongkai Yu, Tianyun Zhang</p>
+                  <p class="publication-venue">ACM International Conference on Multimedia, 2025</p>
+                </div>
+                <div class="publication-tags" aria-label="Publication details"><span class="publication-number" aria-hidden="true">07</span><span>Co-first author</span></div>
+              </li>
+              <li class="publication-item">
+                <div class="publication-copy">
+                  <h3><a class="publication-title-link" href="https://doi.org/10.1109/ICASSP49660.2025.10888541" target="_blank" rel="noreferrer">Robust Multi-Task Adversarial Attacks Using Min-Max Optimization</a></h3>
+                  <p class="publication-authors">Jiacheng Guo, Lei Li, Haochen Yang, Baocheng Geng, Hongkai Yu, Minghai Qin, Tianyun Zhang</p>
+                  <p class="publication-venue">IEEE International Conference on Acoustics, Speech, and Signal Processing (ICASSP), 2025</p>
+                </div>
+                <div class="publication-tags" aria-label="Publication details"><span class="publication-number" aria-hidden="true">08</span><span>Conference</span></div>
+              </li>
+              <li class="publication-item">
+                <div class="publication-copy">
+                  <h3><a class="publication-title-link" href="https://doi.org/10.1016/j.neucom.2025.130865" target="_blank" rel="noreferrer">A Min-Max Optimization Framework for Sparse Multi-Task Deep Neural Network</a></h3>
+                  <p class="publication-authors">Jiacheng Guo, Lei Li, Huiming Sun, Minghai Qin, Hongkai Yu, Tianyun Zhang</p>
+                  <p class="publication-venue">Neurocomputing, 2025</p>
+                </div>
+                <div class="publication-tags" aria-label="Publication details"><span class="publication-number" aria-hidden="true">09</span><span>Journal</span></div>
+              </li>
+              <li class="publication-item">
+                <div class="publication-copy">
+                  <h3><a class="publication-title-link" href="https://arxiv.org/abs/2411.17936" target="_blank" rel="noreferrer">Stealthy Multi-Task Adversarial Attacks</a></h3>
+                  <p class="publication-authors">Jiacheng Guo, Tianyun Zhang, Lei Li, Haochen Yang, Hongkai Yu, Minghai Qin</p>
+                  <p class="publication-venue">European Conference on Computer Vision (ECCV), 2026</p>
+                </div>
+                <div class="publication-tags" aria-label="Publication details"><span class="publication-number" aria-hidden="true">10</span><span>Conference</span></div>
+              </li>
+            </ol>
+          </section>
+
+          <section class="content-section" id="background" aria-labelledby="background-title">
+            <h2 id="background-title">Background</h2>
+            <div class="background-block">
+              <h3>Experience</h3>
+              <article class="timeline-item featured-item">
+                <div class="timeline-topline"><h3>University of Minnesota, Twin Cities</h3><time>May - Aug 2026</time></div>
+                <p class="timeline-role">Research Intern · Minneapolis, Minnesota</p>
+                <p>Developed NOVA, a tensor-native GPU codec for efficient LLM checkpoint compression, under the supervision of Prof. Caiwen Ding. The work combines prediction, transform coding, Hessian-guided optimization, and residual repair to reduce latency and energy use.</p>
+              </article>
+            </div>
+            <div class="background-block">
+              <h3>Education</h3>
+              <div class="education-list">
+                <article class="timeline-item"><div class="timeline-topline"><h3>Cleveland State University</h3><time>2023 - Present</time></div><p class="timeline-role">PhD Candidate in Computer Science</p><p>GPA 3.81/4.0 · Advisor: Dr. Tianyun Zhang</p></article>
+                <article class="timeline-item"><div class="timeline-topline"><h3>Qingdao University</h3><time>2021 - 2023</time></div><p class="timeline-role">MS in Software Engineering</p><p>GPA 3.81/4.0 · Advisor: Dr. Min Gan</p></article>
+                <article class="timeline-item"><div class="timeline-topline"><h3>University of Jinan</h3><time>2016 - 2020</time></div><p class="timeline-role">BS in Information and Computing Sciences</p><p>Advanced algebra, mathematical analysis, and discrete mathematics</p></article>
+              </div>
+            </div>
+          </section>
+
+          <section class="content-section contact-section" id="contact" aria-labelledby="contact-title">
+            <h2 id="contact-title">Contact</h2>
+            <p>For research conversations and collaborations, the best way to reach me is by email.</p>
+            <a class="contact-link" href="mailto:l.li15@vikes.csuohio.edu">l.li15@vikes.csuohio.edu</a>
+          </section>
+        </article>
       </main>
 
-      <footer class="site-footer">
-        <p>Lei Li · Cleveland State University</p>
-        <p>© 2026</p>
-      </footer>
+      <footer class="site-footer"><p>© 2026 Lei Li</p></footer>
     </div>
   </body>
 </html>

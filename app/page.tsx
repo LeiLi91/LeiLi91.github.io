@@ -138,99 +138,93 @@ export default function Home() {
       </a>
 
       <header className="site-header">
-        <a className="brand" href="#top" aria-label="Lei Li, home">
-          LL<span aria-hidden="true">.</span>
-        </a>
-        <nav className="site-nav" aria-label="Primary navigation">
-          <a href="#research">Research</a>
-          <a href="#publications">Publications</a>
-          <a href="#background">Background</a>
-          <a className="nav-contact" href="mailto:l.li15@vikes.csuohio.edu">
-            Contact <span aria-hidden="true">↗</span>
+        <div className="header-inner">
+          <a className="brand" href="#top" aria-label="Lei Li, home">
+            Lei Li
           </a>
-        </nav>
+          <nav className="site-nav" aria-label="Primary navigation">
+            <a href="#research">Research</a>
+            <a href="#publications">Publications</a>
+            <a href="#background">Background</a>
+          </nav>
+          <details className="mobile-navigation">
+            <summary aria-label="Open navigation">
+              <span aria-hidden="true">☰</span>
+            </summary>
+            <div>
+              <a href="#research">Research</a>
+              <a href="#publications">Publications</a>
+              <a href="#background">Background</a>
+            </div>
+          </details>
+        </div>
       </header>
 
-      <main id="main">
-        <section className="hero" aria-labelledby="hero-title">
-          <div className="hero-copy">
-            <h1 id="hero-title" aria-label="Lei Li">
-              <span className="name-line">Lei</span>
-              <span className="name-line name-line-offset">
-                Li<span className="name-dot" aria-hidden="true">.</span>
-              </span>
-            </h1>
-            <div className="hero-actions">
-              <a className="button button-primary" href="mailto:l.li15@vikes.csuohio.edu">
-                Get in touch <span aria-hidden="true">↗</span>
+      <main className="page-layout" id="main">
+        <aside className="profile-sidebar" aria-label="Profile">
+          <div className="profile-avatar" aria-hidden="true">LL</div>
+          <div className="profile-summary">
+            <p className="profile-name">Lei Li</p>
+            <p>PhD Candidate at Cleveland State University</p>
+          </div>
+          <a className="profile-email-button" href="mailto:l.li15@vikes.csuohio.edu">
+            Email
+          </a>
+          <ul className="profile-meta">
+            <li><span aria-hidden="true">●</span> Cleveland, Ohio</li>
+            <li><span aria-hidden="true">◆</span> Cleveland State University</li>
+            <li>
+              <a href="mailto:l.li15@vikes.csuohio.edu">
+                <span aria-hidden="true">✉</span> Email
               </a>
-              <a className="button button-secondary" href="#publications">
-                View publications <span aria-hidden="true">↓</span>
+            </li>
+            <li>
+              <a href="https://github.com/LeiLi91">
+                <span aria-hidden="true">⌘</span> GitHub
               </a>
-            </div>
-          </div>
+            </li>
+          </ul>
+        </aside>
 
-          <aside className="hero-card" aria-label="Current position and research summary">
-            <div className="availability-line">
-              <span className="status-dot" aria-hidden="true" />
-              Cleveland, Ohio
-            </div>
-            <div className="fact">
-              <p className="fact-label">Currently</p>
-              <p>PhD Candidate at Cleveland State University</p>
-            </div>
-            <div className="fact">
-              <p className="fact-label">Research</p>
-              <p>Federated learning, deep learning, and mathematical optimization</p>
-            </div>
-            <div className="fact">
-              <p className="fact-label">Recent work</p>
-              <p>Fast, tensor-native compression for large language models</p>
-            </div>
-          </aside>
-        </section>
+        <article className="content-column">
+          <section className="intro-section" aria-labelledby="hero-title">
+            <h1 id="hero-title">Lei Li</h1>
+            <h2>About Me</h2>
+            <p>
+              I&apos;m a PhD Candidate in Computer Science at <strong>Cleveland State University</strong>.
+            </p>
+            <p>
+              My work connects algorithm design with efficient AI systems, focusing on methods that
+              are adaptive, robust, and practical to deploy. My recent work explores fast,
+              tensor-native compression for large language models.
+            </p>
+          </section>
 
-        <section className="section" id="research" aria-labelledby="research-title">
-          <div className="section-heading">
-            <p className="section-kicker">01 / Research</p>
-            <div>
-              <h2 id="research-title">Building learning systems that do more with less.</h2>
-              <p className="section-intro">
-                My work connects algorithm design with efficient AI systems,
-                focusing on methods that are adaptive, robust, and practical to deploy.
-              </p>
-            </div>
-          </div>
+          <section className="content-section" id="research" aria-labelledby="research-title">
+            <h2 id="research-title">Research Interests</h2>
+            <p>
+              My research focuses on federated learning, efficient AI systems, and mathematical
+              optimization, with emphasis on:
+            </p>
+            <ul className="research-list">
+              {researchAreas.map((area) => (
+                <li key={area.number}>
+                  <strong>{area.title}</strong>
+                  <span>{area.description}</span>
+                </li>
+              ))}
+            </ul>
+          </section>
 
-          <div className="research-grid">
-            {researchAreas.map((area) => (
-              <article className="research-card" key={area.number}>
-                <p className="card-number">{area.number}</p>
-                <h3>{area.title}</h3>
-                <p>{area.description}</p>
-              </article>
-            ))}
-          </div>
-        </section>
-
-        <section className="section" id="publications" aria-labelledby="publications-title">
-          <div className="section-heading">
-            <p className="section-kicker">02 / Publications</p>
-            <div>
-              <h2 id="publications-title">Research across efficient learning and perception.</h2>
-              <p className="section-intro">
-                Selected journal and conference work spanning federated learning,
-                sparse training, model compression, optimization, and multimodal perception.
-              </p>
-            </div>
-          </div>
-
-          <ol className="publication-list">
+          <section className="content-section" id="publications" aria-labelledby="publications-title">
+            <h2 id="publications-title">Publications</h2>
+            <p>
+              Selected journal and conference work spanning federated learning, sparse training,
+              model compression, optimization, and multimodal perception.
+            </p>
+            <ol className="publication-list">
             {publications.map((publication, index) => (
               <li className="publication-item" key={publication.title}>
-                <p className="publication-index" aria-hidden="true">
-                  {String(index + 1).padStart(2, "0")}
-                </p>
                 <div className="publication-copy">
                   <h3>
                     {publication.url ? (
@@ -252,24 +246,22 @@ export default function Home() {
                   </p>
                 </div>
                 <div className="publication-tags" aria-label="Publication details">
+                  <span className="publication-number" aria-hidden="true">
+                    {String(index + 1).padStart(2, "0")}
+                  </span>
                   {publication.tags.map((tag) => (
                     <span key={tag}>{tag}</span>
                   ))}
                 </div>
               </li>
             ))}
-          </ol>
-        </section>
+            </ol>
+          </section>
 
-        <section className="section" id="background" aria-labelledby="background-title">
-          <div className="section-heading compact-heading">
-            <p className="section-kicker">03 / Background</p>
-            <h2 id="background-title">Experience shaped by research and mathematics.</h2>
-          </div>
-
-          <div className="background-grid">
-            <div className="background-column">
-              <p className="column-label">Experience</p>
+          <section className="content-section" id="background" aria-labelledby="background-title">
+            <h2 id="background-title">Background</h2>
+            <div className="background-block">
+              <h3>Experience</h3>
               <article className="timeline-item featured-item">
                 <div className="timeline-topline">
                   <h3>University of Minnesota, Twin Cities</h3>
@@ -283,11 +275,10 @@ export default function Home() {
                   optimization, and residual repair to reduce latency and energy use.
                 </p>
               </article>
-
             </div>
 
-            <div className="background-column">
-              <p className="column-label">Education</p>
+            <div className="background-block">
+              <h3>Education</h3>
               <div className="education-list">
                 {education.map((item) => (
                   <article className="timeline-item" key={item.school}>
@@ -300,29 +291,23 @@ export default function Home() {
                   </article>
                 ))}
               </div>
-
             </div>
-          </div>
-        </section>
+          </section>
 
-        <section className="contact-section" id="contact" aria-labelledby="contact-title">
-          <div className="contact-panel">
-            <p className="section-kicker light-kicker">04 / Contact</p>
-            <h2 id="contact-title">Let&apos;s talk about efficient and collaborative AI.</h2>
+          <section className="content-section contact-section" id="contact" aria-labelledby="contact-title">
+            <h2 id="contact-title">Contact</h2>
             <p>
-              For research conversations and collaborations, the best way to
-              reach me is by email.
+              For research conversations and collaborations, the best way to reach me is by email.
             </p>
             <a className="contact-link" href="mailto:l.li15@vikes.csuohio.edu">
-              l.li15@vikes.csuohio.edu <span aria-hidden="true">↗</span>
+              l.li15@vikes.csuohio.edu
             </a>
-          </div>
-        </section>
+          </section>
+        </article>
       </main>
 
       <footer className="site-footer">
-        <p>Lei Li · Cleveland State University</p>
-        <p>© 2026</p>
+        <p>© 2026 Lei Li</p>
       </footer>
     </div>
   );
