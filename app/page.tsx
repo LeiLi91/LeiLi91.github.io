@@ -170,7 +170,13 @@ export default function Home() {
       <main className="page-layout" id="main">
         <aside className="profile-sidebar" aria-label="Profile">
           <div className="profile-avatar">
-            <img src="/lei-li-profile.jpg" alt="Lei Li" />
+            <img
+              src="/lei-li-profile.jpg"
+              alt="Lei Li"
+              width={152}
+              height={152}
+              style={{ display: "block", width: "100%", height: "100%", maxWidth: "100%", objectFit: "cover" }}
+            />
           </div>
           <div className="profile-summary">
             <p className="profile-name">Lei Li</p>

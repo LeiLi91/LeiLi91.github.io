@@ -64,13 +64,13 @@ test("ships a framework-free GitHub Pages entry point", async () => {
 
   assert.match(index, /<!doctype html>/i);
   assert.match(index, /<html lang="en">/i);
-  assert.match(index, /<link rel="stylesheet" href="\.\/app\/globals\.css"/i);
+  assert.match(index, /<link rel="stylesheet" href="\.\/app\/globals\.css\?v=20260809-2"/i);
   assert.match(index, /<link rel="canonical" href="https:\/\/leili91\.github\.io\/"/i);
   assert.match(index, /<meta property="og:image" content="https:\/\/leili91\.github\.io\/og\.png">/i);
   assert.match(index, /id="research"/);
   assert.match(index, /id="publications"/);
   assert.match(index, /id="background"/);
-  assert.match(index, /<img src="\/lei-li-profile\.jpg" alt="Lei Li">/);
+  assert.match(index, /<img src="\/lei-li-profile\.jpg" alt="Lei Li" width="152" height="152" style="[^"]+">/);
   assert.match(index, /NOVA: A Tensor-Native GPU Codec/);
   assert.equal((index.match(/<h1\b/g) ?? []).length, 1);
   assert.equal((index.match(/class="publication-item"/g) ?? []).length, 11);
