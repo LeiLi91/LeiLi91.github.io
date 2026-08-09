@@ -77,6 +77,12 @@ test("ships a framework-free GitHub Pages entry point", async () => {
   assert.equal((index.match(/target="_blank" rel="noreferrer"/g) ?? []).length, 8);
   assert.match(index, /href="https:\/\/ojs\.aaai\.org\/index\.php\/AAAI\/article\/view\/34019"/);
   assert.match(index, /href="https:\/\/openaccess\.thecvf\.com\/content\/CVPR2026\/html\//);
+  assert.match(index, /<p class="publication-venue">HPCA2027<\/p>/);
+  assert.match(index, /<p class="publication-venue">AAAI2027<\/p>/);
+  assert.match(index, /<p class="publication-venue">TCSVT2026<\/p>/);
+  assert.match(index, /<p class="publication-venue">CVPR2026<\/p>/);
+  assert.doesNotMatch(index, /IEEE International Symposium on High-Performance Computer Architecture/);
+  assert.doesNotMatch(index, /AAAI Conference on Artificial Intelligence/);
   assert.doesNotMatch(index, /Selected awards|Tools &amp; interests|Mount Tai/);
   assert.doesNotMatch(index, /PhD Candidate · Computer Science|I study efficient and adaptive machine learning/);
   assert.doesNotMatch(index, /<script|_next|vinext|react|codex-preview/i);

@@ -24,8 +24,7 @@ const publications = [
     title:
       "NOVA: A Tensor-Native GPU Codec for Fast and Accuracy-Aware LLM Weight Compression",
     authors: "Lei Li, Haochen Yang, Ben Mechels, Tianyun Zhang, Caiwen Ding",
-    venue:
-      "IEEE International Symposium on High-Performance Computer Architecture (HPCA)",
+    venue: "HPCA",
     year: "2027",
     tags: ["Under review", "First author"],
   },
@@ -33,7 +32,7 @@ const publications = [
     title:
       "DyFreeze: A Dynamic Parameter-Freezing Framework for Federated Sparse Training",
     authors: "Lei Li, Haochen Yang, Jiacheng Guo, Hongkai Yu, Minghai Qin, Tianyun Zhang",
-    venue: "AAAI Conference on Artificial Intelligence",
+    venue: "AAAI",
     year: "2027",
     tags: ["Under review", "First author"],
   },
@@ -42,7 +41,7 @@ const publications = [
       "FedSTA: Spatio-Temporal Alternation for Efficient Federated Multi-Task Learning",
     url: "https://doi.org/10.1109/TCSVT.2026.3681239",
     authors: "Lei Li, Haochen Yang, Jiacheng Guo, Hongkai Yu, Minghai Qin, Tianyun Zhang",
-    venue: "IEEE Transactions on Circuits and Systems for Video Technology",
+    venue: "TCSVT",
     year: "2026",
     tags: ["Journal", "First author"],
   },
@@ -51,7 +50,7 @@ const publications = [
       "An Efficient and Accurate Dynamic Sparse Training Framework Based on Parameter Freezing",
     url: "https://ojs.aaai.org/index.php/AAAI/article/view/34019",
     authors: "Lei Li, Haochen Yang, Jiacheng Guo, Hongkai Yu, Minghai Qin, Tianyun Zhang",
-    venue: "AAAI Conference on Artificial Intelligence",
+    venue: "AAAI",
     year: "2025",
     tags: ["Conference", "First author"],
   },
@@ -59,7 +58,7 @@ const publications = [
     title: "Task-Aware Federated Multi-Task Learning",
     url: "https://doi.org/10.1145/3743093.3771067",
     authors: "Lei Li, Haochen Yang, Jiacheng Guo, Hongkai Yu, Minghai Qin, Tianyun Zhang",
-    venue: "ACM Multimedia Asia",
+    venue: "MMAsia",
     year: "2025",
     tags: ["Conference", "First author"],
   },
@@ -69,7 +68,7 @@ const publications = [
     url: "https://openaccess.thecvf.com/content/CVPR2026/html/Yang_Unsupervised_Multi-agent_and_Single-agent_Perception_from_Cooperative_Views_CVPR_2026_paper.html",
     authors:
       "Haochen Yang, Baolu Li, Lei Li, Delin Ren, Jiacheng Guo, Minghai Qin, Tianyun Zhang, Hongkai Yu",
-    venue: "IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)",
+    venue: "CVPR",
     year: "2026",
     tags: ["Conference"],
   },
@@ -78,7 +77,7 @@ const publications = [
       "DA3D: Domain-Aware Dynamic Adaptation for All-Weather Multimodal 3D Detection",
     url: "https://doi.org/10.1145/3746027.3755708",
     authors: "Haochen Yang, Lei Li, Jiacheng Guo, Baolu Li, Minghai Qin, Hongkai Yu, Tianyun Zhang",
-    venue: "ACM International Conference on Multimedia",
+    venue: "MM",
     year: "2025",
     tags: ["Co-first author"],
   },
@@ -86,7 +85,7 @@ const publications = [
     title: "Robust Multi-Task Adversarial Attacks Using Min-Max Optimization",
     url: "https://doi.org/10.1109/ICASSP49660.2025.10888541",
     authors: "Jiacheng Guo, Lei Li, Haochen Yang, Baocheng Geng, Hongkai Yu, Minghai Qin, Tianyun Zhang",
-    venue: "IEEE International Conference on Acoustics, Speech, and Signal Processing (ICASSP)",
+    venue: "ICASSP",
     year: "2025",
     tags: ["Conference"],
   },
@@ -103,7 +102,7 @@ const publications = [
     title: "Stealthy Multi-Task Adversarial Attacks",
     url: "https://arxiv.org/abs/2411.17936",
     authors: "Jiacheng Guo, Tianyun Zhang, Lei Li, Haochen Yang, Hongkai Yu, Minghai Qin",
-    venue: "European Conference on Computer Vision (ECCV)",
+    venue: "ECCV",
     year: "2026",
     tags: ["Conference"],
   },
@@ -242,7 +241,7 @@ export default function Home() {
                   </h3>
                   <p className="publication-authors">{publication.authors}</p>
                   <p className="publication-venue">
-                    {publication.venue}, {publication.year}
+                    {publication.venue}{publication.year}
                   </p>
                 </div>
                 <div className="publication-tags" aria-label="Publication details">
